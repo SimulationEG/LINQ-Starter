@@ -3,7 +3,7 @@ using LmsLinq.Models;
 namespace LmsLinq.Data;
 
 /// <summary>
-/// In-memory LMS database. Query any list with LINQ (Where, Select, Join, GroupBy, ...).
+/// In-memory LMS database. Every table is exposed as a List for LINQ quizzes.
 /// </summary>
 public sealed class LmsDb
 {
@@ -74,24 +74,44 @@ public sealed class LmsDb
 
     public void PrintCounts()
     {
-        Console.WriteLine("=== LmsDb row counts ===");
-        Console.WriteLine($"Departments:              {DepartmentList.Count}");
-        Console.WriteLine($"Programs:                 {ProgramList.Count}");
-        Console.WriteLine($"Courses:                  {CourseList.Count}");
-        Console.WriteLine($"Users:                    {UserList.Count}");
-        Console.WriteLine($"StudentList:              {StudentList.Count}");
-        Console.WriteLine($"InstructorList:           {InstructorList.Count}");
-        Console.WriteLine($"Sections:                 {SectionList.Count}");
-        Console.WriteLine($"Enrollments:              {EnrollmentList.Count}");
-        Console.WriteLine($"AssessmentsList:          {AssessmentsList.Count}");
-        Console.WriteLine($"AssessmentAttempts:       {AssessmentAttemptList.Count}");
-        Console.WriteLine($"AttemptAnswers:           {AttemptAnswerList.Count}");
-        Console.WriteLine($"AttendanceRecords:        {AttendanceRecordList.Count}");
-        Console.WriteLine($"Invoices:                 {InvoiceList.Count}");
-        Console.WriteLine($"Payments:                 {PaymentList.Count}");
-        Console.WriteLine($"Lessons:                  {LessonList.Count}");
-        Console.WriteLine($"Questions:                {QuestionList.Count}");
-        Console.WriteLine($"Announcements:            {AnnouncementList.Count}");
-        Console.WriteLine($"AuditLogs:                {AuditLogList.Count}");
+        Console.WriteLine("=== LmsDb — all lists ===");
+        Console.WriteLine($"DepartmentList:              {DepartmentList.Count}");
+        Console.WriteLine($"ProgramList:                 {ProgramList.Count}");
+        Console.WriteLine($"CourseList:                  {CourseList.Count}");
+        Console.WriteLine($"ProgramCourseList:           {ProgramCourseList.Count}");
+        Console.WriteLine($"CoursePrerequisiteList:      {CoursePrerequisiteList.Count}");
+        Console.WriteLine($"UserList:                    {UserList.Count}");
+        Console.WriteLine($"RoleList:                    {RoleList.Count}");
+        Console.WriteLine($"UserRoleList:                {UserRoleList.Count}");
+        Console.WriteLine($"StudentList:                 {StudentList.Count}");
+        Console.WriteLine($"InstructorList:              {InstructorList.Count}");
+        Console.WriteLine($"ProgramMembershipList:       {ProgramMembershipList.Count}");
+        Console.WriteLine($"AcademicTermList:            {AcademicTermList.Count}");
+        Console.WriteLine($"SectionList:                 {SectionList.Count}");
+        Console.WriteLine($"SectionInstructorList:       {SectionInstructorList.Count}");
+        Console.WriteLine($"SectionMeetingSlotList:      {SectionMeetingSlotList.Count}");
+        Console.WriteLine($"EnrollmentList:              {EnrollmentList.Count}");
+        Console.WriteLine($"CourseModuleList:            {CourseModuleList.Count}");
+        Console.WriteLine($"LessonList:                  {LessonList.Count}");
+        Console.WriteLine($"LessonVersionList:           {LessonVersionList.Count}");
+        Console.WriteLine($"LearningResourceList:        {LearningResourceList.Count}");
+        Console.WriteLine($"LearningResourceVersionList: {LearningResourceVersionList.Count}");
+        Console.WriteLine($"QuestionList:                {QuestionList.Count}");
+        Console.WriteLine($"QuestionChoiceList:          {QuestionChoiceList.Count}");
+        Console.WriteLine($"AssessmentsList:             {AssessmentsList.Count}");
+        Console.WriteLine($"AssessmentQuestionList:      {AssessmentQuestionList.Count}");
+        Console.WriteLine($"AssessmentAttemptList:       {AssessmentAttemptList.Count}");
+        Console.WriteLine($"AttemptAnswerList:           {AttemptAnswerList.Count}");
+        Console.WriteLine($"AttendanceSessionList:       {AttendanceSessionList.Count}");
+        Console.WriteLine($"AttendanceRecordList:        {AttendanceRecordList.Count}");
+        Console.WriteLine($"AnnouncementList:            {AnnouncementList.Count}");
+        Console.WriteLine($"InvoiceList:                 {InvoiceList.Count}");
+        Console.WriteLine($"InvoiceItemList:             {InvoiceItemList.Count}");
+        Console.WriteLine($"PaymentList:                 {PaymentList.Count}");
+        Console.WriteLine($"AuditLogList:                {AuditLogList.Count}");
+        Console.WriteLine($"AssessmentTypeList:          {AssessmentTypeList.Count}");
+        Console.WriteLine($"AttendanceStatusList:        {AttendanceStatusList.Count}");
+        Console.WriteLine($"EnrollmentStatusList:        {EnrollmentStatusList.Count}");
+        Console.WriteLine($"PaymentMethodList:           {PaymentMethodList.Count}");
     }
 }

@@ -1,9 +1,11 @@
-﻿# LINQ-Starter — LmsTrainingLab LINQ lab (.NET 10)
+﻿# LINQ-Starter
 
-Student starter for Simulation Academy. Same in-memory LMS model + large seeder as **LINQ**, but `Program.cs` has exercise TODOs only.
+https://github.com/SimulationEG/LINQ-Starter
+
+Same realistic LMS data as [LINQ](https://github.com/SimulationEG/LINQ). Write your quizzes in `Program.cs`.
 
 ```bash
-dotnet run --project LmsLinq
+dotnet run --project LmsLinq -c Release
+var db = LmsDb.CreateSeeded(42);
+// db.StudentList, db.AssessmentsList, db.EnrollmentList, ...
 ```
-
-Use `db.StudentList`, `db.AssessmentsList`, `db.EnrollmentList`, etc.
