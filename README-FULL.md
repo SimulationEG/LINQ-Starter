@@ -52,9 +52,9 @@ var db = LmsDb.CreateSeeded(seed: 42);
 
 ## Layout
 
-- `Models/Entities.cs` — all table POCOs  
+- `Models/{Academic,Identity,Delivery,...}/` — one class per file (38 entities)  
 - `Data/LmsDb.cs` — every `*List`  
-- `Data/LmsSeeder.cs` — realistic names, courses, quizzes, enrollments, payments  
+- `Data/LmsSeeder.cs` + `Data/Seed/LmsSeeder.*.cs` — partial seeder by area  
 - `Program.cs` — sample LINQ demos  
 
 Org: **SimulationEG**
